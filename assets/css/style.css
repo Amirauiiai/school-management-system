@@ -1,0 +1,64 @@
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial;}
+body{background:#f4f6fa;color:#0f172a;}
+
+/* LOGIN */
+#login-page{
+  height:100vh;display:flex;justify-content:center;align-items:center;
+}
+.login-box{
+  width:360px;background:#fff;padding:28px;border-radius:14px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+.login-row{display:flex;flex-direction:column;margin:10px 0;}
+.login-row label{font-size:14px;color:#475569;margin-bottom:4px;}
+.login-row input{
+  padding:10px;border-radius:8px;border:1px solid #cbd5e1;
+}
+.btn{
+  width:100%;margin-top:18px;background:linear-gradient(90deg,#0284c7,#0ea5a4);
+  padding:10px;border:none;border-radius:8px;color:#fff;font-weight:700;
+  cursor:pointer;font-size:15px;
+}
+
+/* DASHBOARD LAYOUT */
+.dashboard{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:240px 1fr;
+}
+
+/* SIDEBAR */
+.sidebar{
+  background:#0f172a;color:#fff;padding:20px;display:flex;flex-direction:column;
+}
+.sidebar h2{margin-bottom:14px;}
+.nav a{
+  display:block;background:transparent;text-decoration:none;color:#fff;
+  padding:10px;border-radius:8px;margin:4px 0;cursor:pointer;
+}
+.nav a:hover, .nav .active{
+  background:rgba(255,255,255,0.1);
+}
+
+/* MAIN */
+.main{
+  background:#f7f9fc;padding:24px;
+}
+
+/* ACTION BLOCKS */
+.block-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+}
+.block{
+  background:#fff;padding:20px;border-radius:12px;
+  border:1px solid #e5e7eb;
+  box-shadow:0 3px 10px rgba(0,0,0,0.04);
+  cursor:pointer;transition:0.2s;
+}
+.block:hover{
+  transform:translateY(-4px);
+  box-shadow:0 6px 14px rgba(0,0,0,0.1);
+}
